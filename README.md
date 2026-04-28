@@ -1,6 +1,8 @@
-# Job Finder Chatbot with RAG
+# CareerCanvas – AI Job Assistant (RAG-Based System)
 
-This project is a chatbot application aimed at helping users find job opportunities and get relevant answers to questions about job roles. It leverages Retrieval-Augmented Generation (RAG) to provide personalized job recommendations and answers based on a user's skills, experience, and preferences. The system uses **Azure OpenAI**, **Azure AI Search**, and **Azure PostgreSQL Vector Database** for efficient and accurate search results. The backend is built with **Java** and **Spring Boot**.
+CareerCanvas is an AI-powered job search assistant that leverages Retrieval-Augmented Generation (RAG) to provide intelligent job recommendations and answer user queries based on relevant job data.
+
+This project demonstrates how modern AI systems combine LLMs, vector search, and backend APIs to build real-world applications.
 
 ## Images
 
@@ -9,7 +11,16 @@ This project is a chatbot application aimed at helping users find job opportunit
 
 ![Alt text](https://github.com/shank250/CareerCanvas-msft-raghack/blob/main/Images/Query1.png)
 
+## My Contribution
 
+This project focuses on building and enhancing an AI-powered job assistant by implementing and refining the core RAG pipeline, backend logic, and LLM integration to deliver intelligent job recommendations and query responses.
+
+Key areas I focused on:
+
+- Understanding and working with the RAG pipeline
+- Backend logic for job search and query handling
+- Integration with LLM-based response generation
+- Improving clarity of data flow and system design
 
 ## Features
 
@@ -42,7 +53,7 @@ This project is a chatbot application aimed at helping users find job opportunit
 
 Clone the project repository:
 
-git clone [https://github.com/shank250/CareerCanvas-msft-raghack](https://github.com/shank250/CareerCanvas-msft-raghack)
+git clone [https://github.com/shivamsingh0017/CareerCanvas-AI-Job-Assistant.git](https://github.com/shivamsingh0017/CareerCanvas-AI-Job-Assistant.git)
 
 Navigate to the project directory:
 
